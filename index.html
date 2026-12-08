@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e261e">
+  <title>At Kapi’s Pace</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a href="index.html" class="wordmark">Kapi<span>.</span></a>
+    <span class="mast-label">An interactive portrait</span>
+    <button id="sound" type="button" aria-pressed="false"><span aria-hidden="true">♪</span> Sound off</button>
+  </header>
+  <main id="experience" data-scene="door">
+    <section class="copy" aria-labelledby="title">
+      <p class="eyebrow" id="chapter">01 / 05 <span>THE DOOR</span></p>
+      <div class="story" id="story">
+        <h1 id="title" tabindex="-1">At Kapi’s<br><em>pace.</em></h1>
+        <p id="description">You’re at the door. There’s a little dog on the other side.</p>
+      </div>
+      <p id="instruction">Knock to let him know you’re here.</p>
+      <div id="controls">
+        <button id="action" type="button">Knock softly</button>
+        <button id="alternate" type="button" hidden>Find a scent by tapping</button>
+      </div>
+      <progress id="pet-progress" max="3" value="0" aria-label="Pets given" hidden></progress>
+      <p id="status" role="status"></p>
+      <ol class="steps" aria-label="Five moments">
+        <li aria-current="step"><span class="sr">Door</span></li><li><span class="sr">Scent</span></li><li><span class="sr">Listen</span></li><li><span class="sr">Pet Kapi</span></li><li><span class="sr">Happy Kapi</span></li>
+      </ol>
+      <noscript>Enable JavaScript to interact with Kapi.</noscript>
+    </section>
+    <figure id="field" class="field" aria-labelledby="caption">
+      <div class="frame">
+        <img class="portrait now" draggable="false" src="assets/kapi-now.webp" alt="Kapi, a cream cockapoo in a pale blue shirt">
+        <img class="portrait baby" draggable="false" src="assets/kapi-baby.webp" alt="Kapi as a puppy in a black bow tie" aria-hidden="true">
+        <div class="veil" aria-hidden="true"></div>
+        <div id="pet-area" aria-hidden="true" hidden></div>
+        <div class="hearts" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+        <button type="button" class="scent-token" id="nose" aria-label="Scent circle. Use arrow keys to move it." hidden><span aria-hidden="true">+</span></button>
+        <button type="button" class="echo" id="echo" aria-label="Catch the pulse" hidden><span aria-hidden="true">◉</span></button>
+        <div class="scent-marks" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <figcaption id="caption">KAPI AT HOME</figcaption>
+    </figure>
+  </main>
+  <footer><span>THE INTERFACE IS THE MESSAGE</span><span>CCT 360</span></footer>
+</body>
+</html>
